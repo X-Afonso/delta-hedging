@@ -8,8 +8,8 @@ from gbm import simulate_gbm
 def delta_hedge_pnl(S0, K, T, r, sigma, mu, n_rebalance, n_paths, seed=None, sigma_hedge=None):
     """Final P&L of selling one call at the BS price and delta hedging it.
 
-    The stock moves with volatility sigma (real volatility). 
-    The call is sold and hedged with sigma_hedge (predicted volatility).
+    The stock moves with volatility sigma (realized volatility). 
+    The call is sold and hedged with sigma_hedge (implied volatility).
 
     Returns one P&L for each path, in an array (n_paths,).
     """
